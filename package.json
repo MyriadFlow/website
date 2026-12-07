@@ -27,5 +27,11 @@
   },
   "dependencies": {
     "three": "^0.187.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "linkinator>glob": "^14.0.6",
+      "glob>minimatch": "^11.0.8"
+    }
   }
 }
