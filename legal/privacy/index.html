@@ -101,8 +101,10 @@
                 </li>
                 <li>
                   <b>Payments</b>: your Pro subscription’s status and renewal date, and the invoices, amounts and
-                  transaction references for your build orders, to keep your plan right and meet tax and accounting
-                  rules. Card and bank details go to the payment providers; we don’t see or store them.
+                  payment references for your build orders, to keep your plan right and meet tax and accounting rules.
+                  Card details go to Dodo Payments; we don’t see or store them. A bank transfer reaches us with the
+                  details your bank sends, such as the payer’s name and account. If you pay for Pro in USDC, we record
+                  the transaction, the sending wallet address, the amount and the time.
                 </li>
                 <li>
                   <b>Product Passports and FlowTags</b>: product, material, compliance and lifecycle records, and each
@@ -149,6 +151,11 @@
                   Records copied there are public and permanent and can’t be changed or deleted, so we don’t put your
                   name, email address or postal address in them.
                 </li>
+                <li>
+                  <b>USDC payments.</b> A payment in USDC is recorded permanently on its public blockchain. Anyone can
+                  see the transfer from your wallet to ours, though not that it’s yours unless they can link the wallet
+                  to you some other way.
+                </li>
               </ul>
             </section>
             <section id="sharing">
@@ -160,7 +167,7 @@
                 <li><b>Our hosting and storage providers</b>, which run the app, its database and your files.</li>
                 <li>
                   <b>Our payment providers</b>: Dodo Payments, which sells Pro subscriptions as merchant of record and
-                  receives your name and email to do so, and the provider that issues your build order invoices.
+                  receives your name and email to do so, and our bank, which receives build order payments.
                 </li>
                 <li><b>Manufacturing partners and couriers</b>, who need your design or your delivery details.</li>
                 <li><b>Authorities</b>, where the law requires it.</li>
