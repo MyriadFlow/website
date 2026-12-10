@@ -18,8 +18,8 @@ manufacturing intelligence engine, turns a brief into specifications, parametric
 feasibility checks, prototype jobs and a production handoff. **Phygitals** give a physical
 product a verifiable digital life through a FlowTag and a Product Passport.
 
-The platform is in private beta. New projects are set up by the team, in
-[our Discord](https://discord.gg/38jktRtuY7).
+The platform is in private beta. New projects start in
+[the app](https://app.myriadflow.com).
 
 ## Registration
 
@@ -40,7 +40,7 @@ The platform is in private beta. New projects are set up by the team, in
 
 | Reason | Where to go |
 |---|---|
-| Start a project | [Discord](https://discord.gg/38jktRtuY7) — fastest while we're in private beta |
+| Start a project | [app.myriadflow.com](https://app.myriadflow.com) — we're in private beta |
 | Partnerships, press, manufacturing capacity | [contact@myriadflow.com](mailto:contact@myriadflow.com) |
 | Anything else | [myriadflow.com/contact](https://myriadflow.com/contact) |
 

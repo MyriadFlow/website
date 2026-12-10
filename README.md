@@ -207,7 +207,7 @@ Images come from the design canvas and live in `public/img/`; the per-page logo 
 
 ## Get involved
 
-- **Have an idea?** MyriadFlow is in private beta — [join the Discord](https://discord.gg/38jktRtuY7) to start a project. A sentence is enough.
+- **Have an idea?** MyriadFlow is in private beta — [start a project in the app](https://app.myriadflow.com). A sentence is enough.
 - **Run printers, a makerspace or a factory?** Become a manufacturing partner.
 - **Follow along:** [Discord](https://discord.gg/38jktRtuY7) · [Telegram](https://t.me/MyriadFlow) · [X](https://x.com/0xMyriadFlow) · [Instagram](https://www.instagram.com/0xmyriadflow)
 
