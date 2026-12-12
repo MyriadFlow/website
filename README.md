@@ -47,6 +47,31 @@ opened a CAD tool.
 
 **The promise:** Describe it. Shape it. Prove it. Back it. Make it. Ship it.
 
+## What works today
+
+The app ([app.myriadflow.com](https://app.myriadflow.com)) already runs the core loop for one solid piece in one
+material, up to 250 mm:
+
+```
+  idea ── TVASTR ── send to MyriadFlow ──┐
+                                         ├── files ready ── pre-orders ── goes ahead ── made + FlowTag ── shipped
+  your own design (files + photos) ──────┘                     │
+                                                               └── not enough, or cancelled ── everyone refunded
+```
+
+- **Two ways in.** Shape an idea with TVASTR and send it to our engineers, or bring a design you already made
+  (STEP, STL, 3MF…) with photos. Either way we check it, prepare it for production and keep it private if the
+  creator wants.
+- **One store.** Any design that's been sent to us can be sold through pre-orders, at `/pre-orders`. The creator
+  writes the page; we review it. Buyers pay a 20% deposit in USDC. If enough people pre-order by the deadline, we
+  ask for the rest, make the batch, put a FlowTag in each one and ship it. If not, everyone is refunded.
+- **MyriadFlow makes, sells and holds the money.** Creators don't need a factory, a shop or a payment account.
+  Payments stay with us; creator rewards come later.
+- **Every unit has a passport.** Its FlowTag opens a Product Passport with a tamper-evident lifecycle log, owned by
+  the buyer.
+
+The webapp's README has the details.
+
 ## Two connected products
 
 | | |
@@ -200,7 +225,7 @@ Images come from the design canvas and live in `public/img/`; the per-page logo 
   GitHub Pages serves static files only, so the send has to happen off it. Until then the
   form falls back to a pre-filled email, which loses the attachment.
 - Bump the date on the Terms and the Privacy Policy whenever either text changes — both
-  read 26 November 2026.
+  read 12 December 2026.
 - Have a lawyer licensed in Georgia review the Terms and the Privacy Policy. The open
   questions for them are listed in the legal text draft.
 - Self-host the fonts (Bai Jamjuree, Barlow and JetBrains Mono load from Google Fonts).
