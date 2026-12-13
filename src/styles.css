@@ -5337,6 +5337,40 @@ body[data-page="hub"] .page-hero .display {
   text-decoration: underline;
 }
 
+/* ---------- 404 ---------- */
+
+.nf {
+  display: grid;
+  align-items: center;
+}
+
+.nf-in {
+  display: grid;
+  gap: 26px;
+  justify-items: center;
+  text-align: center;
+}
+
+.nf-in .display {
+  max-width: 12ch;
+}
+
+.nf-path {
+  color: var(--cyan, #30d8ff);
+  word-break: break-all;
+}
+
+.nf-links {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.nf-links a {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* ---------- 3D hosts ---------- */
 
 /* kept in the layout (an element with display:none never intersects, so the lazy

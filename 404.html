@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page not found — MyriadFlow</title>
+    <meta name="description" content="This page isn’t here. Head back to MyriadFlow, the Vibe Manufacturing launchpad." />
+    <meta name="robots" content="noindex" />
+
+    <!--@include head-->
+  </head>
+
+  <body data-page="notfound">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!--@include nav-->
+
+    <main id="main">
+      <section class="hero nf" id="top">
+        <div class="hero-bg" aria-hidden="true">
+          <i class="glow g1"></i><i class="glow g2"></i><i class="glow g3"></i><i class="grid"></i>
+        </div>
+        <div class="wrap nf-in">
+          <p class="eyebrow" data-a="up">404 · Part not found</p>
+          <h1 class="display" data-a="up">This part isn’t <span class="grad-text">in the BOM.</span></h1>
+          <div class="cta-prompt" data-a="card">
+            <span class="prompt-mark" aria-hidden="true">›</span>
+            <p class="prompt-text">make <span class="nf-path">this page</span><i class="caret" aria-hidden="true"></i></p>
+          </div>
+          <p class="sec-lede center cta-lede" data-a="up">
+            The page you’re after moved, or never left the drawing board. Either way, the rest of the site is
+            right where we left it.
+          </p>
+          <div class="cta-row center" data-a="up">
+            <a class="btn btn-primary btn-lg" href="/">Back to home</a>
+            <a class="btn btn-ghost btn-lg" href="https://app.myriadflow.com" target="_blank" rel="noopener">Start a project</a>
+          </div>
+          <p class="nf-links" data-a="up">
+            Or try <a href="/builds">Builds</a> · <a href="/phygitals">Phygitals</a> · <a href="/resources/pitch/">the pitch deck</a> · <a href="/contact">Contact</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!--@include footer-->
+
+    <script>
+      document.querySelector(".nf-path").textContent = decodeURIComponent(location.pathname).slice(0, 60);
+    </script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

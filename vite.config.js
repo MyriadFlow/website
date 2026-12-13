@@ -75,6 +75,7 @@ export default defineConfig({
         "community-guidelines": page("./legal/community-guidelines/index.html"),
         resources: page("./resources/index.html"),
         pitch: page("./resources/pitch/index.html"),
+        notfound: page("./404.html"),
       },
     },
   },
