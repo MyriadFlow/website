@@ -224,8 +224,8 @@ Images come from the design canvas and live in `public/img/`; the per-page logo 
   function that calls Resend (or similar) and forwards the brief with its attachment.
   GitHub Pages serves static files only, so the send has to happen off it. Until then the
   form falls back to a pre-filled email, which loses the attachment.
-- Bump the date on the Terms and the Privacy Policy whenever either text changes — both
-  read 12 December 2026.
+- Bump the date on the Terms and the Privacy Policy whenever either text changes. The Terms
+  read 12 December 2026, the Privacy Policy 26 December 2026.
 - Have a lawyer licensed in Georgia review the Terms and the Privacy Policy. The open
   questions for them are listed in the legal text draft.
 - Self-host the fonts (Bai Jamjuree, Barlow and JetBrains Mono load from Google Fonts).
